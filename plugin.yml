@@ -1,0 +1,14 @@
+name: MsgUI
+main: MsgUI\Main
+version: 1.0.0
+api: 5.0.0
+description: Send UI-based messages to players.
+commands:
+  msgui:
+    description: Send a UI message to a player
+    usage: "/msgui <player> <message...>"
+    permission: msgui.command
+permissions:
+  msgui.command:
+    description: Allows using /msgui
+    default: op
